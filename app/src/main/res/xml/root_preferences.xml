@@ -1,0 +1,33 @@
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory app:title="@string/markers_header">
+
+        <EditTextPreference
+            app:key="ray"
+            app:defaultValue="10"
+            app:title="@string/marker_ray"
+            android:inputType="number"
+            android:digits="0123456789"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            app:defaultValue="@string/VIBRATE"
+            app:entries="@array/reply_entries"
+            app:entryValues="@array/reply_values"
+            app:key="reply"
+            app:title="@string/reply_title"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/notifications_header">
+
+        <SwitchPreference
+            app:key="Notifications"
+            app:title="@string/marker_notification" >
+
+        </SwitchPreference>
+
+    </PreferenceCategory>
+</PreferenceScreen>

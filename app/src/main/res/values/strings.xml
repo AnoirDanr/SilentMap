@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">SILENT MAP</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="PERMISSION_GRANTED">Permesso garantito!</string>
+    <string name="PERMISSION_NOT_GRANTED">Permesso non garantito!</string>
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+    <!-- Preference Titles -->
+    <string name="markers_header">Posizioni</string>
+    <string name="notifications_header">Notifiche</string>
+
+
+    <!-- Messages Preferences -->
+    <string name="marker_ray">Raggio della posizione</string>
+    <string name="reply_title">Tipologia di modalità silenziosa</string>
+    <string name="VIBRATE">VIBRATE</string>
+    <string name="NON_DISTURB">NON_DISTURB</string>
+
+
+    <!-- Drawer settings -->
+    <string name="drawer_open">OPEN</string>
+    <string name="drawer_close">CLOSE</string>
+    <string name="remove_marker">Rimuove il marker</string>
+    <string name="marker_notification">Notifiche della posizione</string>
+
+
+</resources>

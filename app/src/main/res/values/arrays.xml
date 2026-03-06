@@ -1,0 +1,12 @@
+<resources>
+    <!-- Reply Preference -->
+    <string-array name="reply_entries">
+        <item>Vibrate mode</item>
+        <item>Non disturb mode</item>
+    </string-array>
+
+    <string-array name="reply_values">
+        <item name="VIBRATE">@string/VIBRATE</item>
+        <item name="NON_DISTURB">@string/NON_DISTURB</item>
+    </string-array>
+</resources>
